@@ -22,6 +22,7 @@ The *A Closer Look* button sends viewers to a page of the two and three phrase w
 
 When clicked, the user is taken back to the homepage with the phrase in the input box. The link also turns purple so the user knows they have used it before.
 
+<img width="745" height="270" alt="Screenshot 2026-12-06 134218" src="https://github.com/user-attachments/assets/70f567c1-4b16-4397-afc9-b6d3d7e13910" />
 <img width="745" height="315" alt="Screenshot 2026-12-06 132308" src="https://github.com/user-attachments/assets/1ce33afd-a037-48ef-985d-e39a1f009930" />
 <img width="945" height="390" alt="Screenshot 2026-12-06 132151" src="https://github.com/user-attachments/assets/aa321310-1933-4d99-9500-6fbd90234a7d" /><br>
 
