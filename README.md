@@ -9,21 +9,28 @@ Link to [video documentation](https://youtu.be/tVZOJPHGqjQ)
 
 ## Documentation:
 
-<img width="745" height="250" alt="Screenshot 2026-11-30 182020" src="https://github.com/user-attachments/assets/fa45b94d-d6cf-46d1-b043-ab3cbf3a33d5" /><br>
+<img width="745" height="315" alt="Screenshot 2026-12-06 131856" src="https://github.com/user-attachments/assets/001f17ac-4b2e-4d74-a30c-047323b2f4b0" /><br>
 
 A user begins typing a phrase on the homepage. Pressing the 'enter' key or clicking the *Search* button, if the two or three word phrase is a common one I have said, it fills in the rest of the input with a statement I have said. **The font is my handwriting!**<br>
 
-<img width="745" height="250" alt="Screenshot 2026-11-30 182216" src="https://github.com/user-attachments/assets/fdb4578e-8a3e-49ec-beee-bd50a3b3a3e2" />
-<img width="745" height="250" alt="Screenshot 2026-11-30 182232" src="https://github.com/user-attachments/assets/344ddf74-e00c-4ece-ac13-370a2b861f80" /><br>
+<img width="745" height="315" alt="Screenshot 2026-12-06 131937" src="https://github.com/user-attachments/assets/2bfe1b8b-b55c-4c71-9764-4f6210f60bfd" />
+<img width="745" height="315" alt="Screenshot 2026-12-06 131921" src="https://github.com/user-attachments/assets/c386edca-c7b0-4d85-90ef-e3d8f2a6afb4" /><br>
 
-The *A Closer Look* button sends viewers to a page of the two and three phrase words that will prompt a result.<br>
+The *A Closer Look* button sends viewers to a page of the two and three phrase words that will prompt a result. Phrases not in this list will return itself with no changes when the user searches.
 
-<img width="745" height="250" alt="Screenshot 2026-11-30 182148" src="https://github.com/user-attachments/assets/cd5b051d-07d1-45b6-a5f3-c3a2a81ed61c" />
+<img width="945" height="390" alt="Screenshot 2026-12-06 132010" src="https://github.com/user-attachments/assets/5a745670-98f0-47be-8068-d2f9abf73e03" /><br>
 
-The *I'm Curious* button on the homepage acts as Google's "I'm Feeling Lucky" button. When a phrase is typed, it shows a sentence I have said starting with the phrase and generates 5 sentences that I have said that are either related topically or share the same starting phrase.<br>
+When clicked, the user is taken back to the homepage with the phrase in the input box. The link also turns purple so the user knows they have used it before.
 
-<img width="745" height="250" alt="Screenshot 2026-11-30 182511" src="https://github.com/user-attachments/assets/d1e38e8f-631e-44f5-8240-b0b47116b5ea" />
-<img width="745" height="250" alt="Screenshot 2026-11-30 182455" src="https://github.com/user-attachments/assets/4a1bdae8-bd48-4ae4-86aa-81833d67dd34" /><br>
+<img width="745" height="315" alt="Screenshot 2026-12-06 132308" src="https://github.com/user-attachments/assets/1ce33afd-a037-48ef-985d-e39a1f009930" />
+<img width="945" height="390" alt="Screenshot 2026-12-06 132151" src="https://github.com/user-attachments/assets/aa321310-1933-4d99-9500-6fbd90234a7d" /><br>
+
+The *I'm Curious* button on the homepage acts as Google's "I'm Feeling Lucky" button. With a phrase in the input, it finds a sentence that starts with it and generates 5 sentences that I have said that are either related topically or share the same starting phrase. If a user already searched for a sentence, it still works. <br>
+
+<img width="745" height="260" alt="Screenshot 2026-12-06 132511" src="https://github.com/user-attachments/assets/1ec8b117-de6c-450a-b5fc-88714d9b924f" />
+<img width="746" height="260" alt="Screenshot 2026-12-06 132536" src="https://github.com/user-attachments/assets/2b631215-6cf5-43af-b164-f53a5dfff4dd" />
+<img width="745" height="260" alt="Screenshot 2026-12-06 132603" src="https://github.com/user-attachments/assets/c83b2487-22c5-46bb-911b-b754f5b384cc" />
+<img width="745" height="260" alt="Screenshot 2026-12-06 132643" src="https://github.com/user-attachments/assets/03dfd5f5-e474-4ae4-bbd4-beebf9a88581" /><br>
 
 I filtered out names and phrases that would reveal the information of those I spoke about for their security. It likely has flaws even after playing it for hours. I want the information revealed to pertain to me so I will edit as I go. 
 
