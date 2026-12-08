@@ -26,12 +26,14 @@ When clicked, the user is taken back to the homepage with the phrase in the inpu
 <img width="745" height="315" alt="Screenshot 2026-12-06 132308" src="https://github.com/user-attachments/assets/1ce33afd-a037-48ef-985d-e39a1f009930" />
 <img width="945" height="390" alt="Screenshot 2026-12-06 132151" src="https://github.com/user-attachments/assets/aa321310-1933-4d99-9500-6fbd90234a7d" /><br>
 
-The *I'm Curious* button on the homepage acts as Google's "I'm Feeling Lucky" button. With a phrase in the input, it finds a sentence that starts with it and generates 5 sentences that I have said that are either related topically or share the same starting phrase. If a user already searched for a sentence, it still works. <br>
+The *I'm Curious* button on the homepage acts as Google's "I'm Feeling Lucky" button. With a phrase in the input, it finds a sentence that starts with it and generates 5 sentences that I have said that are either related topically or share the same starting phrase. If a user already generated a sentence, it still works. <br>
 
-<img width="745" height="260" alt="Screenshot 2026-12-06 132511" src="https://github.com/user-attachments/assets/1ec8b117-de6c-450a-b5fc-88714d9b924f" />
-<img width="746" height="260" alt="Screenshot 2026-12-06 132536" src="https://github.com/user-attachments/assets/2b631215-6cf5-43af-b164-f53a5dfff4dd" />
-<img width="745" height="260" alt="Screenshot 2026-12-06 132603" src="https://github.com/user-attachments/assets/c83b2487-22c5-46bb-911b-b754f5b384cc" />
-<img width="745" height="260" alt="Screenshot 2026-12-06 132643" src="https://github.com/user-attachments/assets/03dfd5f5-e474-4ae4-bbd4-beebf9a88581" /><br>
+<img width="765" height="290" alt="Screenshot 2026-12-08 175412" src="https://github.com/user-attachments/assets/190ad3fb-79c1-4730-89ac-f95f2f0a2f94" />
+<img width="765" height="290" alt="Screenshot 2026-12-08 175452" src="https://github.com/user-attachments/assets/2cd1f32c-86d6-43d9-b49d-ecafdd05dc07" />
+<img width="765" height="290" alt="Screenshot 2026-12-08 180106" src="https://github.com/user-attachments/assets/9d2d254a-f373-46b9-9f42-d310bcbfe3aa" />
+<img width="765" height="290" alt="Screenshot 2026-12-08 175947" src="https://github.com/user-attachments/assets/f8d5a3c0-0545-4b52-bccf-8c782fcfebee" />
+<img width="765" height="290" alt="Screenshot 2026-12-08 180029" src="https://github.com/user-attachments/assets/d58b7609-80c4-4937-9ca0-6854712310dc" />
+<br>
 
 I filtered out names and phrases that would reveal the information of those I spoke about for their security. It likely has flaws even after playing it for hours. I want the information revealed to pertain to me so I will edit as I go. 
 
