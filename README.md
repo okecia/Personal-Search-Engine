@@ -1,7 +1,7 @@
 # All Access: A Personal Search Engine
-An experimental follow-up on the Personal Digital Lexicon from last semester where I put my messages to my best friend from March 2023 to April 2026 into a searchable profile. There are over 150k messages. This project took my thoughts out of the personal space they exist in and isolates them entire from their context. Despite it is not much different from how my personal data is collected and passed around by various tech companies, being the one to make these decisions made my data feel more real. As time went on, a project meant to show everything ended up being cleaned, reorganized, and filtered to prepare it for presentation. I am interested in expanding it further and exploring what personal data mean to me and how (or if) displays of it can exist in a public form.
+An experimental follow-up on the Personal Digital Lexicon from last semester where I put my messages to my best friend from March 2023 to April 2026 into a searchable profile. There are over 150k messages. This project took my thoughts out of the personal space they exist in and isolates them entirely from their context. Despite it is not much different from how my personal data is collected and passed around by various tech companies, being the one to make these decisions made my data feel more real. As time went on, a project meant to show everything ended up being cleaned, reorganized, and filtered to prepare it for presentation. I am interested in expanding it further and exploring what personal data mean to me and how (or if) displays of it can exist in a public form.
 
-The project uses Python to analyze the files, Flask to send them to an HTML file that directs a CSS file and Javascript file running p5.js. The layout is inspired by the Google homepage in 2007, my birth year. Attached is a version that works in the console.
+The project uses Python to analyze the files, Flask to send them to an HTML file that directs a CSS file and Javascript file running p5.js. The layout is inspired by the Google homepage in 2007, my birth year. Since this project only exists locally, attached is a version that works in the console. I used this for debugging purposes. 
 
 Link to [video documentation](https://youtu.be/UxiTh_n62b0)
 
@@ -37,7 +37,7 @@ The *I'm Curious* button on the homepage acts as Google's "I'm Feeling Lucky" bu
 
 I filtered out names and phrases that would reveal the information of those I spoke about for their security. It likely has flaws even after playing it for hours. I want the information revealed to pertain to me so I will edit as I go. 
 
-I have the infrastructure to deploy this if I want to, but right now it only exists for me.
+I have the infrastructure to deploy this if I want to, but right now it only exists for me and I will likely keep it that way. 
 
 -------------------------------------------------------------------------------------------------------------------------------------
 # First Part of final project: reviewing what I had last time and making it better
